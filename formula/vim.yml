@@ -1,5 +1,5 @@
 summary: Vi IMproved - enhanced vi editor
 webpage: https://www.vim.org/
-version: 9.1.0500
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/vim-9.1.0500-android-29-arm64-v8a.release.tar.xz
-bin-sha: 8b91c183db0b1c301fbca32645cf3f48f898f6e31ec8bad129bd554342407f3b
+version: 9.2.1342
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/vim-9.2.1342-android-29-arm64-v8a.release.tar.xz
+bin-sha: 1246e7b8cee224d7439fa623faa7a758d8a969aa91cfb5ea3122b20c6e500d2e

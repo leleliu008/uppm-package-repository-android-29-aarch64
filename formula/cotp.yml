@@ -1,5 +1,5 @@
 summary: TOTP/HOTP authenticator app with import functionality
 webpage: https://github.com/replydev/cotp
-version: 1.7.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/cotp-1.7.1-android-29-arm64-v8a.release.tar.xz
-bin-sha: d5db119f729de383b241dd7b66a885a04ec33de98ded0c5c5640c5f672307d9c
+version: 1.11.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/cotp-1.11.1-android-29-arm64-v8a.release.tar.xz
+bin-sha: 94871c90928cb0e356aa2a42019d1a5f75a6d6b6b39ebae4762da268af2f962c

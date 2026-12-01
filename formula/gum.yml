@@ -1,5 +1,5 @@
 summary: A tool for glamorous shell scripts
 webpage: https://github.com/charmbracelet/gum
-version: 0.14.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/gum-0.14.5-android-29-arm64-v8a.release.tar.xz
-bin-sha: 695e24d23c877a26b3ba56d2b63a8a8ae5e8240b35aa22ac2e26acdfe187935c
+version: 2.0.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/gum-2.0.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: 7c25e2c5f3839da19fa1b765774e8eb2cf6b50c64b6680c0821a5bd04c34c837

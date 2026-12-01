@@ -1,5 +1,5 @@
 summary: Interactive cheatsheet tool for the command-line
 webpage: https://github.com/denisidoro/navi
-version: 2.23.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/navi-2.23.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 25e78d3c09ac26813e3e48bed0ddafedfc5659fd4b20a36cf1c3a705727a619d
+version: 2.24.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/navi-2.24.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: 3a0aba5179848dfc99736f06217438d6d01f2f380ce100488a5b9d6c6a50a769

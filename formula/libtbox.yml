@@ -1,0 +1,5 @@
+summary: A glib-like multi-platform c library
+webpage: https://tboox.org/
+version: 1.8.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libtbox-1.8.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: f122c7b4b576493d6416b3b9d802f0f33db24897645f11f97b2dbaaa9d384171

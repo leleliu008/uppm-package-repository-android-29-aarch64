@@ -1,5 +1,5 @@
 summary: get descriptor table size
-webpage: https://linux.die.net/man/2/getdtablesize
+webpage: https://man7.org/linux/man-pages/man3/getdtablesize.3.html
 version: 1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/libgetdtablesize-1-android-29-arm64-v8a.release.tar.xz
-bin-sha: 452591dcc8a35da850326a9999a0e7afe2bc6521cbbf6a85d974146aaa89bbf6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libgetdtablesize-1-android-29-arm64-v8a.release.tar.xz
+bin-sha: df23a12ede6d3f54f43b25c877bb924d1f5492d3bdd2c498af4ab2d6c0140b43

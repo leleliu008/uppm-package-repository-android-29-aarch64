@@ -1,5 +1,5 @@
 summary: A simple, fast container image builder for Go applications
 webpage: https://ko.build
-version: 0.15.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/ko-0.15.4-android-29-arm64-v8a.release.tar.xz
-bin-sha: dbd0bbc257c6567ae826e8a0b2016eb55780af7bd10cd2c2322f31e4242b2000
+version: 0.19.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/ko-0.19.1-android-29-arm64-v8a.release.tar.xz
+bin-sha: a138c9cdd274b0a30c76bd16cd43db2bd02033b516d4cfd025d6fa937f0995df

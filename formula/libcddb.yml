@@ -1,5 +1,5 @@
 summary: CDDB server access library
 webpage: https://libcddb.sourceforge.io
 version: 1.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/libcddb-1.3.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 866ba8cffb0e0d7451ef8a784aaf9f43e38e79ddf675af0b05552136eb862a97
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libcddb-1.3.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: 80b7df8911535e2d94b2c6a1dcd56c8614f46545e6f46a565f3536dc69c3ca0b

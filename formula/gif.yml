@@ -1,5 +1,5 @@
 summary: Library and utilities for processing GIFs
-webpage: https://giflib.sourceforge.io
-version: 5.2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/gif-5.2.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 4b986380ed74a333794d5d53cd6eec6b670de3b0098efb5b252826da9712fca7
+webpage: https://giflib.sourceforge.net/
+version: 6.1.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/gif-6.1.3-android-29-arm64-v8a.release.tar.xz
+bin-sha: 839f20978da1b45965943161f552fd511b32c6e60eaf75a8876523ad19ff5563

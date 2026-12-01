@@ -1,0 +1,5 @@
+summary: An independent package manager for compiled binaries
+webpage: https://github.com/marwanhawari/stew
+version: 0.6.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/stew-0.6.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: 385cd39493352899159e4ede95392c22d92c261700b48f388ac1a55f8a9fb16c

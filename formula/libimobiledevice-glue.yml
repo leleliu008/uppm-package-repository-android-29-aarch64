@@ -1,5 +1,5 @@
 summary: Library with common system API code for libimobiledevice projects
 webpage: https://libimobiledevice.org/
-version: 1.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/libimobiledevice-glue-1.2.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 5386193809471a460d6ff3bf42c4428fb41cdab671d02ea404e3ae8bdd3c3452
+version: 1.3.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libimobiledevice-glue-1.3.3-android-29-arm64-v8a.release.tar.xz
+bin-sha: 90fc18a285a9744f4b4d76605ece32f9e98cf205bcad4182c403cd40c5c3c69c

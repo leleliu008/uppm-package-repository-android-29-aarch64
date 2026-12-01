@@ -1,5 +1,5 @@
-summary: hexdump cli
+summary: A command-line tool to display file content or data from standard input in a human-readable format
 webpage: https://www.25thandclement.com/~william/projects/hexdump.c.html
 version: 20181215
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/hexdump-20181215-android-29-arm64-v8a.release.tar.xz
-bin-sha: 42dee97f535e1b04429712936445111e23047266bf0838751ff1c5a753ad16f0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/hexdump-20181215-android-29-arm64-v8a.release.tar.xz
+bin-sha: 3da8fc09c363318dec977eb5cd6838e2962b63da38f4d5358b125a65b60680be

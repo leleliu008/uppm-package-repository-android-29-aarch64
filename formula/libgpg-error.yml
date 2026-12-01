@@ -1,5 +1,5 @@
 summary: Common error values for all GnuPG components
 webpage: https://www.gnupg.org/related_software/libgpg-error
-version: 1.49
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/libgpg-error-1.49-android-29-arm64-v8a.release.tar.xz
-bin-sha: ae0c18b3dd9122e62977d18d75cb47e354cbae115b83158d76f750afced2b74c
+version: 1.61
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libgpg-error-1.61-android-29-arm64-v8a.release.tar.xz
+bin-sha: 4e7ab0cc1837b6f26de6d0056337b018ed58731804f63c9cbd400db72aae7250

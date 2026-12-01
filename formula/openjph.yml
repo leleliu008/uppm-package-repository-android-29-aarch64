@@ -1,0 +1,5 @@
+summary: Open-source implementation of JPEG2000 Part-15 (or JPH or HTJ2K)
+webpage: https://github.com/aous72/OpenJPH
+version: 0.33.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/openjph-0.33.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: ebc8c12ee318a7d69d5d67a8710588fd5a8249e7c6283631a8d3241a2c6293f5

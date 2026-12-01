@@ -1,5 +1,5 @@
-summary: A fork of OpenSSL that is designed to meet Google needs
+summary: A fork of OpenSSL that is designed to meet the needs of Google
 webpage: https://boringssl.googlesource.com/boringssl/
-version: 2025.01.22
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/boringssl-2025.01.22-android-29-arm64-v8a.release.tar.xz
-bin-sha: 40505a286f942963d472399a4b1677ddf0d7ca1de3f57456b6ab69f909236877
+version: 0.20261105.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/boringssl-0.20261105.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: 722830a7c16f4b06d785f44e47013e8835a27f36bd0fb005a45e8aaa42f2ca15

@@ -1,5 +1,5 @@
 summary: GNU grep, egrep and fgrep
 webpage: https://www.gnu.org/software/grep
-version: 3.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2025.01.22/grep-3.11-android-29-arm64-v8a.release.tar.xz
-bin-sha: 7147889196fc470fcb0688948477db9fbf6d765fb3d9756bad1ab1babae27ef0
+version: 3.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/grep-3.12-android-29-arm64-v8a.release.tar.xz
+bin-sha: 12c05137d007a2560400f00e9da3d4e79f327f0045aac971ce705bb38f20a793
