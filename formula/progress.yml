@@ -1,5 +1,5 @@
 summary: Coreutils progress viewer
 webpage: https://github.com/Xfennec/progress
 version: 0.17
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/progress-0.17-android-29-arm64-v8a.release.tar.xz
-bin-sha: d8ff741d303c40b70e730c5d2b782131107aceca495ffba153aceeffab071569
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/progress-0.17-android-29-arm64-v8a.release.tar.xz
+bin-sha: c2ee6baf1c4bcaab084b58ca1a99c79ef75073874a79389b758069867544ad5c

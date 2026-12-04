@@ -1,5 +1,5 @@
 summary: A smart and user-friendly command-line shell
 webpage: https://fishshell.com/
 version: 3.7.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/fish-3.7.1-android-29-arm64-v8a.release.tar.xz
-bin-sha: 6a0c6d37446756ce1e4f18ba17366be30fbcf9859f7ee09c2dc9d8b09fa147bf
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/fish-3.7.1-android-29-arm64-v8a.release.tar.xz
+bin-sha: 49c7c95a320f37c96f8af2404fde195ede9b4b9da3aca00f2a1d274884e776ec

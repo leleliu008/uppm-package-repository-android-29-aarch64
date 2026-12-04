@@ -1,5 +1,5 @@
 summary: Library for Qalculate! program
 webpage: https://qalculate.github.io/
-version: 5.13.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libqalculate-5.13.1-android-29-arm64-v8a.release.tar.xz
-bin-sha: c44aa619def4bf48fdefba7a1763c57e4ec12c95f1dc1eb1c54949bf891e11a2
+version: 5.13.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libqalculate-5.13.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: 406235b0c9141f0790313db55a5301afa32f969feca0edbc6ff5907f585446dc

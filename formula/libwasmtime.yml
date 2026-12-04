@@ -1,5 +1,5 @@
 summary: Standalone JIT-style runtime for WebAssembly, using Cranelift
 webpage: https://wasmtime.dev/
-version: 50.0.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libwasmtime-50.0.1-android-29-arm64-v8a.release.tar.xz
-bin-sha: a9f4fa2c66e5d68bb1b2706e373224a4968ba2300c641e008efc698048516d14
+version: 51.0.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libwasmtime-51.0.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: a4d09e46056388cc2e26c4c93e7ccec9a491c6c8dc07788e527bb0863062290a

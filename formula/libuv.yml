@@ -1,5 +1,5 @@
 summary: Multi-platform support library with a focus on asynchronous I/O
 webpage: https://libuv.org/
 version: 1.51.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libuv-1.51.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 1a1ca0db5b7f9a8e3f7575069733801e28a454e6a56d75c3dce5e913aa5b0888
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libuv-1.51.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: c301ffe94848c3fb57485d130f37756bf58738b99da615d000e07f9d01166cb6

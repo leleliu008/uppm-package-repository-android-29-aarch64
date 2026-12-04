@@ -1,5 +1,5 @@
 summary: A command-line tool to convert SVG to PNG
 webpage: https://github.com/linebender/resvg
 version: 0.50.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/resvg-0.50.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 22a372aa350522feb0e6f2d1e2c134fc239b1b88d2ed8bbad73ce2c8746398b9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/resvg-0.50.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: bffcb62b71f9f0d7f5a282f9bb86880bcda8658b5f079852f17988112ee1adfc

@@ -1,5 +1,5 @@
 summary: A lightweight concurrency framework for C++11
 webpage: https://github.com/Amanieu/asyncplusplus
 version: 1.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libasync++-1.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 40b1979b73d0fd475b80b5bb07c932128dd10c484b4b50cc15c60f8ba5fb45da
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libasync++-1.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: d3f089a340a260f4c2daf96f058b8a982c8bf70f09bb910454b367ecfca8a82d

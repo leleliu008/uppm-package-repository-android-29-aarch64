@@ -1,5 +1,5 @@
 summary: C library for reading and writing files containing sampled sound (such as MS Windows WAV and the Apple/SGI AIFF format)
 webpage: http://libsndfile.github.io/libsndfile/
 version: 1.2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libsndfile-1.2.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 4c96748fa2d83ac825f55e0b7bef740727401ba0c4b38bb69bfac733d4b46f03
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libsndfile-1.2.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: ca989525076a84273d1c3ef11a855cb80b7659ab37fc779c95f40899bc083ad2

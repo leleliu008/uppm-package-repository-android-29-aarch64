@@ -1,5 +1,5 @@
 summary: C++11/14/17 std::expected with functional-style extensions
 webpage: https://tl.tartanllama.xyz/en/latest/
 version: 1.3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/tl-expected-1.3.1-android-aarch64.release.tar.xz
-bin-sha: f4b763073a7899acfc8335f6a5f9ab2777e797a6438f23e67b0187ffd8a6e19b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/tl-expected-1.3.1-android-aarch64.release.tar.xz
+bin-sha: 1ace939fbf76ef1bf89d3b0a8dd56694eb9446a519aee754b1b8a4c553bba261

@@ -1,5 +1,5 @@
 summary: A small, clean C library for processing UTF-8 Unicode data
 webpage: https://juliastrings.github.io/utf8proc
 version: 2.12.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libutf8proc-2.12.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 7ac00e980d3b96a1008094cb44b6d9058861548551a918cdbe28396bf7e12683
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libutf8proc-2.12.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: 1a9e30d98ea000b347e4fc6c517621bb32c723ce944cc4ed6af37a48471b3d4a

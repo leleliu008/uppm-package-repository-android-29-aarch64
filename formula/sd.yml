@@ -1,5 +1,5 @@
 summary: Intuitive find & replace CLI
 webpage: https://github.com/chmln/sd
 version: 1.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/sd-1.1.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 98ecf6e5f479ee439e0c81421eefdc2e27dd72aa568fabf1d383b30f03502da4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/sd-1.1.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: a6ce0742dbb67bf2b0784738d037eeadbf5a292286b77725d0739825a4d42d3c

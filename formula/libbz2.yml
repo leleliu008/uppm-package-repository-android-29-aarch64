@@ -1,5 +1,5 @@
 summary: Burrows–Wheeler-based data compression library with high compression ratio
 webpage: https://sourceware.org/bzip2
 version: 1.0.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libbz2-1.0.8-android-29-arm64-v8a.release.tar.xz
-bin-sha: 96e60ffd04a249d25a3b322e78f8e78dbcd54f982ef2e1e5fc423de0410d5142
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libbz2-1.0.8-android-29-arm64-v8a.release.tar.xz
+bin-sha: f3345453984cc21d82d49566f6e53eb04b2cd93fbd37ed7a4bff0db0dd428999

@@ -1,5 +1,5 @@
 summary: WebP Image format GdkPixbuf loader
 webpage: https://github.com/aruiz/webp-pixbuf-loader
 version: 0.2.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/webp-pixbuf-loader-0.2.7-android-29-arm64-v8a.release.tar.xz
-bin-sha: ea551b676795efa49d306c2cfd1691c4d162fae92220d6c1ffcff6cf36e7d002
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/webp-pixbuf-loader-0.2.7-android-29-arm64-v8a.release.tar.xz
+bin-sha: be792fb68a9c4139c8f1bc733a39f11d8c5f7447fb7ccf3c0e6a5ce4051213b8

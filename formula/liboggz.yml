@@ -1,5 +1,5 @@
 summary: C library for manipulating Ogg files
 webpage: https://www.xiph.org/oggz/
 version: 1.1.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/liboggz-1.1.3-android-29-arm64-v8a.release.tar.xz
-bin-sha: 6925be5ab26c05490b63cd0dc199d0a9266637ecac64957322cd1a4ebf626def
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/liboggz-1.1.3-android-29-arm64-v8a.release.tar.xz
+bin-sha: 73ac6da029f126d25afc42ccfad8e5662f6c67adb41551eb698e232e649fc0b2

@@ -1,5 +1,5 @@
 summary: ISO AAC audio encoder
 webpage: https://sourceforge.net/projects/faac
 version: 2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/faac-2.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 6c256e956fa645b87804211ff08659a495f42f112ba4cf9a3c7e0d98e25f1f98
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/faac-2.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: bc767412f1c9f1a862a737dd6fad1a8a076447d1e4725a45d34697fe4c9b3af6

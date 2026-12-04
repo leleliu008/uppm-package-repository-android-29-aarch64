@@ -1,5 +1,5 @@
 summary: DNS library written in C
 webpage: https://nlnetlabs.nl/projects/ldns/
 version: 1.9.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libldns-1.9.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: a3e879c553a925258cbb4d435d1eb47df6755536ffd8087ba94bcf7b3c83ba3f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libldns-1.9.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: 00cb43d3cb10fd27e6c22c58344ef50b289858e3b1c4f5972416618b113ce603

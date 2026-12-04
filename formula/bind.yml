@@ -1,5 +1,5 @@
 summary: Implementation of the DNS protocols
 webpage: https://www.isc.org/downloads/bind
-version: 9.20.30
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/bind-9.20.30-android-29-arm64-v8a.release.tar.xz
-bin-sha: a4dc2b2d19ea10e7f6336a5d0cf45644fdd2eb6bd4e374a864abcb5198cda568
+version: 9.20.31
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/bind-9.20.31-android-29-arm64-v8a.release.tar.xz
+bin-sha: 21ccf408600f337a3b84f66b7ae555423bd09d14aefe8e6f3b2adac4efe22324

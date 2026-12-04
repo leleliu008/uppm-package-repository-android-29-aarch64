@@ -1,5 +1,5 @@
 summary: VP8/VP9 video codec
 webpage: https://www.webmproject.org/code/
 version: 1.17.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libvpx-1.17.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 17c32cf640d753efe44ca78cc5533a2c010061bd4ee8f0649468f8b9106e9f29
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libvpx-1.17.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: 3c7a9c6094557e5d3e38906fe86b41c7cc2a00752edf53f9ef20a28a92383209

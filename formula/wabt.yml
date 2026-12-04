@@ -1,5 +1,5 @@
 summary: Web Assembly Binary Toolkit
 webpage: https://github.com/WebAssembly/wabt
 version: 1.0.42
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/wabt-1.0.42-android-29-arm64-v8a.release.tar.xz
-bin-sha: 6a8c26d9e3bf7b99ef572e7b0739bdc154fe6b4abef2f4ab32dc41ab2b849bcd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/wabt-1.0.42-android-29-arm64-v8a.release.tar.xz
+bin-sha: a7508a12a9d909acc260c44f908ff32429f8979aef26f0df152da314be8d6a64

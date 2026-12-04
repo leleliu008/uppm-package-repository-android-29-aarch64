@@ -1,5 +1,5 @@
 summary: C library for jq
 webpage: https://jqlang.github.io/jq/
 version: 1.8.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libjq-1.8.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 7b8a5c332a83e641703ef232dab10bfeb2f40892ea4baf3f5fff2743f8f24747
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libjq-1.8.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: 9f9468574fcd1c095ffa4e621a7a0cd0fe1ac46b6ed792775f6bea9a823dae73

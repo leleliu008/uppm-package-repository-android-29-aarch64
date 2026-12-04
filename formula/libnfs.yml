@@ -1,5 +1,5 @@
 summary: C client library for NFS
 webpage: https://github.com/sahlberg/libnfs
-version: 8.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libnfs-8.0.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 768160b7def5058259a401f7bac41d5b6b1080d7c13ee8a43e96a540ad7bacad
+version: 8.1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libnfs-8.1.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: a2b41f7ea23d066de2249f22c37235b971805936dd06be817ba9cfe61fcbbeeb

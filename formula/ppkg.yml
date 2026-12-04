@@ -1,5 +1,5 @@
 summary: A portable package manager for Unix-like systems
 webpage: https://github.com/leleliu008/ppkg
 version: 0.1000.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/ppkg-0.1000.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 0637970f318adf8b80226f4aafa406e03a2f88f4dad057c6a7648d2b252aecd6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/ppkg-0.1000.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: 78c0c90c3bcd45ee1e6092c22f853db127e2f193f49424be09199553126f2a33

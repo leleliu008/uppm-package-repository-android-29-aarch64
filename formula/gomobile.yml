@@ -1,5 +1,5 @@
 summary: A tool for building and running mobile apps written in Go
 webpage: https://github.com/golang/mobile
-version: 2026.11.17
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/gomobile-2026.11.17-android-29-arm64-v8a.release.tar.xz
-bin-sha: 2bcbb7888fa9010601ebf3617823c33ffebe72cad78a9ec76e3aad430aaa39e1
+version: 2026.12.03
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/gomobile-2026.12.03-android-29-arm64-v8a.release.tar.xz
+bin-sha: 9d303e2283d6eb0534214b8d34e007930d0b8b00d2000808ca9efccb9c1764c0

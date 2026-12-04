@@ -1,5 +1,5 @@
 summary: GNU Transport Layer Security (TLS) Library
 webpage: https://www.gnutls.org/
-version: 3.8.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libgnutls-3.8.13-android-29-arm64-v8a.release.tar.xz
-bin-sha: 6810f429bd56523c3ac4a487970dfe9997519a8b8198c731fced50a596a57adc
+version: 3.8.14
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libgnutls-3.8.14-android-29-arm64-v8a.release.tar.xz
+bin-sha: 075aafd487461aebb950ba2c2d9400d46709557b5249a51be86d27fa8657e610

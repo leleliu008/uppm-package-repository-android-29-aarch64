@@ -1,5 +1,5 @@
 summary: PNG image optimizing utility
 webpage: https://pngquant.org
 version: 3.0.3.crate
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/pngquant-3.0.3.crate-android-29-arm64-v8a.release.tar.xz
-bin-sha: dda4db9eea124143c0cfc57a9842cf88f4f5e5820b2eca91daa33027895e2e89
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/pngquant-3.0.3.crate-android-29-arm64-v8a.release.tar.xz
+bin-sha: 0e312c04d4174317cbd9ab27f08c568b6801e57ed6a4b17c731eec86060c3cb5

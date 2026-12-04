@@ -1,5 +1,5 @@
 summary: Cryptography and SSL/TLS library
 webpage: https://openssl-library.org/
-version: 3.5.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libopenssl-3.5.9-android-29-arm64-v8a.release.tar.xz
-bin-sha: 971f60c660f35508e4b57f82eab0ea9ff660d44eb11ee75c03538adc0f40e8bc
+version: 3.5.10
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libopenssl-3.5.10-android-29-arm64-v8a.release.tar.xz
+bin-sha: 33a879d29074529c87273b81dbb0f025019b78183d6ab8d415f03d5948b270a3

@@ -1,5 +1,5 @@
 summary: Interpreter for the AWK Programming Language
 webpage: https://invisible-island.net/mawk/
 version: 20260302
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/mawk-20260302-android-29-arm64-v8a.release.tar.xz
-bin-sha: 6f4d11c523b842d7f4ee6e93cdff2dd5cd8b9d7308fbd4aa6b1468f7a318024a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/mawk-20260302-android-29-arm64-v8a.release.tar.xz
+bin-sha: db7292a9b6e8778ed4b12be40775a8df7d22ca261c7798bcf9b5181a10969215

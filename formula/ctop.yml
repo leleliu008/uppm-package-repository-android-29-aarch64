@@ -1,5 +1,5 @@
 summary: Top-like interface for container metrics
 webpage: https://ctop.sh
 version: 0.7.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/ctop-0.7.7-android-29-arm64-v8a.release.tar.xz
-bin-sha: 98c135cf0bef37d6fe82f910e6853b285a823958b139df84884860ba24123174
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/ctop-0.7.7-android-29-arm64-v8a.release.tar.xz
+bin-sha: 69f3fe4c292b5ae803475823b59aba16f04cca21367ff95a11ffeb78edac2aa6

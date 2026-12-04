@@ -1,5 +1,5 @@
 summary: Version of the SSL/TLS protocol forked from OpenSSL
 webpage: https://www.libressl.org/
 version: 4.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libressl-4.4.1-android-29-arm64-v8a.release.tar.xz
-bin-sha: 35b14d03b0dadd632d89e4acbfe9fda2a21ff3447dd000cfedca83eb7887e16d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libressl-4.4.1-android-29-arm64-v8a.release.tar.xz
+bin-sha: 08f70e9662d53f70724a9a2b297202a92d07fb8c9d0056c27275c86bdd57c507

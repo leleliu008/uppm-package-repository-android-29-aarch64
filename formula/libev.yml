@@ -1,5 +1,5 @@
 summary: Asynchronous event library
 webpage: http://software.schmorp.de/pkg/libev.html
 version: 4.33
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libev-4.33-android-29-arm64-v8a.release.tar.xz
-bin-sha: bcdf27d71203a9f48e663cd3ec013875762c65e2a2c2c397176de903d40c1c31
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libev-4.33-android-29-arm64-v8a.release.tar.xz
+bin-sha: 5f01d9fd78f20c2d1d86729a3bd8e588c8e9e1d5d6338731f58bca3f025bbdc2

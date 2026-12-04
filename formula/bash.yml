@@ -1,5 +1,5 @@
 summary: Bourne-Again SHell, a UNIX command interpreter
 webpage: https://www.gnu.org/software/bash
 version: 5.3.20
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/bash-5.3.20-android-29-arm64-v8a.release.tar.xz
-bin-sha: e97ef1ab321f9ffa4af59b659978ee528fd8c6b8279e2a1d03114759782a9850
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/bash-5.3.20-android-29-arm64-v8a.release.tar.xz
+bin-sha: e1a3b826b8f10320aac4d15ac743bde2b250e496844c5967aa2c26792b3d71b4

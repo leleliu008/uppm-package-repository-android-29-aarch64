@@ -1,5 +1,5 @@
 summary: A collections of command-line utilities provided by libxml2
 webpage: https://gitlab.gnome.org/GNOME/libxml2
 version: 2.15.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/xmlutils-2.15.4-android-29-arm64-v8a.release.tar.xz
-bin-sha: 9d144368bea55e6fc0ca97220baafc41da034201c8ee09650602282740bba109
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/xmlutils-2.15.4-android-29-arm64-v8a.release.tar.xz
+bin-sha: c8b39e38466e6595624cd1f2b0decf4ce9ada8cce382ecaf3dc05c17199c8739

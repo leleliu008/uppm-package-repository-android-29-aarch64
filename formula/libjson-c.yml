@@ -1,5 +1,5 @@
 summary: A JSON parser for C
 webpage: https://github.com/json-c/json-c
 version: 0.19
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libjson-c-0.19-android-29-arm64-v8a.release.tar.xz
-bin-sha: f3e4bf4ace5732eff1af27567757c6f09ea0103fba4a2e0165ced181addeae18
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libjson-c-0.19-android-29-arm64-v8a.release.tar.xz
+bin-sha: 9e69ead92918eae5a7a585a480bebbe8f91372037f9c7ec6df4476576d2d52e8

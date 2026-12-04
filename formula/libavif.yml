@@ -1,5 +1,5 @@
 summary: Library for encoding and decoding .avif files
 webpage: https://github.com/AOMediaCodec/libavif
 version: 1.4.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libavif-1.4.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 5625c9b70c6bea77100f832b7609d26a20c45f87a3dacef70b157652baff6f21
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libavif-1.4.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: bec8debe38000e611a53699246e33e22e66a9b267dc9d036ef76645566e146cb

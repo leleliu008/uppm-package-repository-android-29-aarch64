@@ -1,5 +1,5 @@
 summary: Graphical front-end for GCC coverage testing tool - gcov
 webpage: http://ltp.sourceforge.net/coverage/lcov.php
 version: 2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/lcov-2.1-android-aarch64.release.tar.xz
-bin-sha: dd3899150fa80db6e2e1cb43d9b8ef7a5980ef07c0f49b6a86557f6b2340052d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/lcov-2.1-android-aarch64.release.tar.xz
+bin-sha: 85df3006d99c4a399c9766c8b82a3cf1e2331bfa5305bdcb724041dc35321ee5

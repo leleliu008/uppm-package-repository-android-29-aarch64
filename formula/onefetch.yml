@@ -1,5 +1,5 @@
 summary: Command-line Git information tool
 webpage: https://github.com/o2sh/onefetch
-version: 3.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/onefetch-3.2.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 2cda8b87052b8a432e863928d457b990286a0d31adfba2038c423998baf5313e
+version: 3.3.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/onefetch-3.3.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: 4e149f39f37599e63d3db56f3efc502bbb3be55f339b22f4319c1cfedfd18596

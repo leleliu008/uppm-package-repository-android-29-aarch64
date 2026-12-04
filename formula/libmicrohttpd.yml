@@ -1,5 +1,5 @@
 summary: Light HTTP/1.1 server library
 webpage: https://www.gnu.org/software/libmicrohttpd
-version: 1.0.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libmicrohttpd-1.0.10-android-29-arm64-v8a.release.tar.xz
-bin-sha: 6b17d3eddc7f45e5685c5276b3e88b9e9e8fda13afe037b67469f47ea82bf7df
+version: 1.0.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libmicrohttpd-1.0.11-android-29-arm64-v8a.release.tar.xz
+bin-sha: ed42cc00c7dc0a89eabfb09649230a332c5c92cc0e6c2c7bd36fa081fd622777

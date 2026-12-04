@@ -1,5 +1,5 @@
 summary: A command-line tool to manipulate ELF files
 webpage: https://github.com/leleliu008/elftool
-version: 2026.11.17
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/elftool-2026.11.17-android-29-arm64-v8a.release.tar.xz
-bin-sha: f8adea24f83b14abd2ccd68db49e804e463cf62112ec1d2685a49603a256fca0
+version: 2026.12.03
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/elftool-2026.12.03-android-29-arm64-v8a.release.tar.xz
+bin-sha: 332de5142c40781bed461bb295cb25df12772e7237116a16ef823fcb433a1855

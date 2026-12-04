@@ -1,5 +1,5 @@
 summary: A modern Git CLI
 webpage: https://github.com/chriswalz/bit
 version: 1.1.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/bit-1.1.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 08e627bbdd67c77eec7af6f45ab7c229f9ca9b68be2fbf690624e459ae1dda94
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/bit-1.1.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: d28a6f7598129bac0602dd17c75522fd7b8f4758da0b6c51bd8594e1b3e0c09c

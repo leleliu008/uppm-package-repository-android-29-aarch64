@@ -1,5 +1,5 @@
 summary: The minimal, blazing-fast, and infinitely customizable prompt for any shell
 webpage: https://starship.rs/
 version: 1.27.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/starship-1.27.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 7663a65bac1f05aaa62ba07a04c3f8ee57a2fd163201f0820e2abffe26ecd483
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/starship-1.27.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: 654f35f17f63008e94b8f1b0f7257b23e50dbb52b66378329a09fddf72730b77

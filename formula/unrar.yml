@@ -1,5 +1,5 @@
 summary: Extract, view, and test RAR archives
 webpage: https://www.rarlab.com/
 version: 6.0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/unrar-6.0.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: deb9b92dd793d26492d3d7f8b260fb2ee1aad298748ebfeff4dd7fc928e62fb2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/unrar-6.0.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: 1e73b28e2a672960d2a0c0f33d7cebe2a9d05b18f170d3e153f2bb957befb54c

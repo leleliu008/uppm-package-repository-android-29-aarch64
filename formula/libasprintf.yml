@@ -1,5 +1,5 @@
 summary: C-style formatted output in C++
 webpage: https://www.gnu.org/software/gettext
 version: 1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libasprintf-1.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 1c669f23ac204bd5bcd97de1f02e0e5b46abb4a7be6886c25e41bdbf83bd05ad
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libasprintf-1.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: de2c768f762fcf4b13e11b5d66cfe9b42257168368b457a59198578a638139d7

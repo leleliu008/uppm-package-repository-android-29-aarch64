@@ -1,5 +1,5 @@
 summary: Save disk space by cleaning non-essential files from software projects
 webpage: https://github.com/tbillington/kondo
 version: 0.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/kondo-0.9-android-29-arm64-v8a.release.tar.xz
-bin-sha: 91d12da67b5fdab4a9c31b1346ed6402dc4c6765b30675ee624bc9e62209c861
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/kondo-0.9-android-29-arm64-v8a.release.tar.xz
+bin-sha: ba14b6651f6646a40d010dab047a9f5a4f3285002d318f375f79ee7d391d5b91

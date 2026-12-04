@@ -1,5 +1,5 @@
 summary: High performance message passing library
 webpage: https://www.open-mpi.org
 version: 4.1.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/openmpi-4.1.6-android-29-arm64-v8a.release.tar.xz
-bin-sha: 33a1aeb39e8376f36f04a6ffd5a7675e75ec46b812e3a74f9efe56ac45598c30
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/openmpi-4.1.6-android-29-arm64-v8a.release.tar.xz
+bin-sha: a3dce5ed425ce73a5cdf1ec108969f5de8d68ab0df01d849976a397afff67eaa

@@ -1,5 +1,5 @@
 summary: Rainbows and unicorns in your console
 webpage: https://github.com/jaseg/lolcat
 version: 1.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/lolcat-1.2-android-29-arm64-v8a.release.tar.xz
-bin-sha: 1ae253363a6303acdfca9167a786b1961fd636770333bf967c23e1047d075f4b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/lolcat-1.2-android-29-arm64-v8a.release.tar.xz
+bin-sha: 7962c297671cd8dd04ac9c941690c46bca1166f1c5499057dfc7cdca9bc6cbb7

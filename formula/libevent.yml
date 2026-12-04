@@ -1,5 +1,5 @@
 summary: Asynchronous event library
 webpage: https://libevent.org/
 version: 2.1.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libevent-2.1.13-android-29-arm64-v8a.release.tar.xz
-bin-sha: 46668466be77007184a5fc8c009741cf0360e5c0f8067a86e11f1947c23b7ac3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libevent-2.1.13-android-29-arm64-v8a.release.tar.xz
+bin-sha: e9376bfb359433e86bf2c51ddcc00bbe33686c62d1621caa13b44090f517d4ec

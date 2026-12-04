@@ -1,5 +1,5 @@
 summary: Graphics library to dynamically manipulate images
 webpage: https://libgd.github.io/
 version: 2.3.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libgd-2.3.3-android-29-arm64-v8a.release.tar.xz
-bin-sha: 2ff4b23a9d730be99058613afb8ce3b44dba1787113fd902608e8456fbf04bc9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libgd-2.3.3-android-29-arm64-v8a.release.tar.xz
+bin-sha: 315c7c32b0701162f6aa4aab8e39ad05f1d37f8334f0c8519993695b0c3a4ef8

@@ -1,5 +1,5 @@
 summary: Ninja-compatible build tool written in C
 webpage: https://github.com/michaelforney/samurai
 version: 1.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/samurai-1.3-android-29-arm64-v8a.release.tar.xz
-bin-sha: 767fd7705260434e6b73bff1fe962968157ae75dbcefd3462700e8cea73617f0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/samurai-1.3-android-29-arm64-v8a.release.tar.xz
+bin-sha: c9b1027358ddd0fd669fecf3a423c384b525715b52b0cb92202cc767e2ed75e1

@@ -1,5 +1,5 @@
 summary: A file server that supports static serving, uploading, searching, accessing control, webdav...
 webpage: https://github.com/sigoden/dufs
 version: 0.47.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/dufs-0.47.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: e7e3c96888256b30da2c434915894b53b0786f5b776294e4cae39ffbe3ed3fe2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/dufs-0.47.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: a5ce61ffac6bd9f3cccb66cf66aff99afc5aaea47b10e17790ef420b794aedb7

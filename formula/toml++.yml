@@ -1,5 +1,5 @@
 summary: A header-only C++17 (or later) library for parsing TOML
 webpage: https://marzer.github.io/tomlplusplus/
-version: 3.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/toml++-3.4.0-android-aarch64.release.tar.xz
-bin-sha: e5241bae087694a4211a96e9a6497333754a2a0f4045a80e55696b3e5b1010fe
+version: 3.5.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/toml++-3.5.1-android-aarch64.release.tar.xz
+bin-sha: 45c7e55c8e26435bb059b5fdc584e34854d16d31aae68f45206c615a08fc08cb

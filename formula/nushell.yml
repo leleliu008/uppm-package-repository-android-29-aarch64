@@ -1,5 +1,5 @@
 summary: A new type of shell
 webpage: https://www.nushell.sh
 version: 0.117.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/nushell-0.117.0-android-29-arm64-v8a.release.tar.xz
-bin-sha: 037c5533543f9c3b4894c372cf6e1f9045d077f68cde90ec9a1b39ef80b301d3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/nushell-0.117.0-android-29-arm64-v8a.release.tar.xz
+bin-sha: dd53e3b9b53c7d2c3eb9e61d111f8039e222d692a4e269f430207d5935f58b91

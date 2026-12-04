@@ -1,5 +1,5 @@
 summary: Cargo subcommand to easily use LLVM source-based code coverage
 webpage: https://static.crates.io/
-version: 0.9.1.crate
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/cargo-llvm-cov-0.9.1.crate-android-29-arm64-v8a.release.tar.xz
-bin-sha: e04fa1594f0109278c1a2039c57c4d7ef8e1a7b1749a26445c23324a785fdca2
+version: 0.9.2.crate
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/cargo-llvm-cov-0.9.2.crate-android-29-arm64-v8a.release.tar.xz
+bin-sha: ac3a8f8e004b055577a61c11b092d920fd0d428681be51a1d6d92794fd725d3c

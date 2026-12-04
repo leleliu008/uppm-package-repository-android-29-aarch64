@@ -1,5 +1,5 @@
 summary: Upload multiple artifacts to GitHub Release in parallel
-webpage: https://tcnksm.github.io/ghr
+webpage: https://github.com/tcnksm/ghr
 version: 0.18.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/ghr-0.18.6-android-29-arm64-v8a.release.tar.xz
-bin-sha: 8686c58c401052c6e24358f4fe8871e42821cf214e612cf26f57cc01f80c4a98
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/ghr-0.18.6-android-29-arm64-v8a.release.tar.xz
+bin-sha: 5322f70d933d3afeb6a8c96274a1e498fa7b75185c0732b17bebaf88b10e0e33

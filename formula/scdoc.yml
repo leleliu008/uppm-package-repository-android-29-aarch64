@@ -1,5 +1,5 @@
 summary: A small man page generator
 webpage: https://sr.ht/~sircmpwn/scdoc/
 version: 1.11.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/scdoc-1.11.5-android-29-arm64-v8a.release.tar.xz
-bin-sha: 5b85f2a378d90159a998b423a5954a0d5b60c100c18fb3cd285e92f4deab8847
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/scdoc-1.11.5-android-29-arm64-v8a.release.tar.xz
+bin-sha: fc46450a43a2448d135f4c9c75a6889c5c94f95c8df85538f0961c1908fc374c

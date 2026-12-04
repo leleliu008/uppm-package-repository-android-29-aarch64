@@ -1,5 +1,5 @@
 summary: XML-based font configuration library
 webpage: https://wiki.freedesktop.org/www/Software/fontconfig
-version: 2.18.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/libfontconfig-2.18.3-android-29-arm64-v8a.release.tar.xz
-bin-sha: 672d084fa2ecedf8d8ea5105009489ad67e35b1e8a19c655bcdbe52363b8d8bc
+version: 2.18.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/libfontconfig-2.18.4-android-29-arm64-v8a.release.tar.xz
+bin-sha: 7218fb040cd08f7a17ebdeced2e9c9030a116e7830daa120ad6b35e472f5c943

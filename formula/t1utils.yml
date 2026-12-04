@@ -1,5 +1,5 @@
 summary: Command-line tools for dealing with Type 1 fonts
 webpage: https://www.lcdf.org/type/
 version: 1.42
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/t1utils-1.42-android-29-arm64-v8a.release.tar.xz
-bin-sha: 1b40cd0ed1cd6fa5b6301c3e37479df2247af2356c76cdc9f1c5d50a754f2c14
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/t1utils-1.42-android-29-arm64-v8a.release.tar.xz
+bin-sha: aab5eeb7b143b0b8564c63a281059e62eb41d862a844f2f221960d14314ece3d

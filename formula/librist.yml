@@ -1,5 +1,5 @@
 summary: Reliable Internet Stream Transport (RIST)
 webpage: https://code.videolan.org/rist/
 version: 0.2.20
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/librist-0.2.20-android-29-arm64-v8a.release.tar.xz
-bin-sha: 1d8352d535d722b4f0aee812a3c14ea45da1e868b03eaec5f35070b50e5af9c9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/librist-0.2.20-android-29-arm64-v8a.release.tar.xz
+bin-sha: 7b9a9fa8026c1dd29a441775e503fd31cf90e21117deaaef2b88165d36017570

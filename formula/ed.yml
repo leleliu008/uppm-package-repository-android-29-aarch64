@@ -1,5 +1,5 @@
 summary: Classic UNIX line editor
 webpage: https://www.gnu.org/software/ed
 version: 1.22.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.1/ed-1.22.6-android-29-arm64-v8a.release.tar.xz
-bin-sha: f7f038ddef78347072c5aa3f063bb3c6a162465b4857b4c11b8355f3aa76a6f1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.1/ed-1.22.6-android-29-arm64-v8a.release.tar.xz
+bin-sha: d80bdbb89412428fcd809e53ece279984faaa12bc71f01ad1979fabf50359bf1

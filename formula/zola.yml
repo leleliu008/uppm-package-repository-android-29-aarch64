@@ -1,5 +1,5 @@
 summary: A fast static site generator in a single binary with everything built-in
 webpage: https://www.getzola.org/
 version: 0.23.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.01.2/zola-0.23.6-android-29-arm64-v8a.release.tar.xz
-bin-sha: 193e26b42f916d077ca8dfa9ffb0a022b4c5ce4f91664792e3a57929b9602f58
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-29-aarch64/releases/download/2026.12.04.2/zola-0.23.6-android-29-arm64-v8a.release.tar.xz
+bin-sha: f526815b0c541025bc9c5b1d1bcf0a84503b979e505d3391768e39447f594175
